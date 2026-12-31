@@ -1,0 +1,12 @@
+[
+ {"id":"latercera","nombre":"La Tercera","url":"https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml","ritmo":"diario","tema":"sociedad","probada":true},
+ {"id":"cooperativa","nombre":"Cooperativa","url":"https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml","ritmo":"diario","tema":"sociedad","probada":true},
+ {"id":"ciper","nombre":"CIPER","url":"https://www.ciperchile.cl/feed/","ritmo":"pausado","tema":"política","probada":true},
+ {"id":"mongabay","nombre":"Mongabay","url":"https://es.mongabay.com/feed/","ritmo":"pausado","tema":"medioambiente","probada":true},
+ {"id":"globalvoices","nombre":"Global Voices","url":"https://es.globalvoices.org/feed/","ritmo":"pausado","tema":"mundo","probada":true},
+ {"id":"conversation","nombre":"The Conversation","url":"https://theconversation.com/es/articles.atom","ritmo":"pausado","tema":"ciencia","probada":true},
+ {"id":"xataka","nombre":"Xataka","url":"https://www.xataka.com/feedburner.xml","ritmo":"diario","tema":"tecnología","probada":true},
+ {"id":"3djuegos","nombre":"3DJuegos","url":"https://www.3djuegos.com/feedburner.xml","ritmo":"diario","tema":"videojuegos","probada":true},
+ {"id":"bbc","nombre":"BBC Mundo","url":"https://feeds.bbci.co.uk/mundo/rss.xml","ritmo":"diario","tema":"mundo","probada":false},
+ {"id":"dw","nombre":"DW Español","url":"https://rss.dw.com/xml/rss-sp-all","ritmo":"diario","tema":"mundo","probada":false}
+]
